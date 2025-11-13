@@ -5,7 +5,7 @@ export default function Header() {
   return(
     <Navbar bg="dark" data-bs-theme="dark" expand="lg" className="py-0 w-100 fixed-top">
       <div className="w-100 d-flex align-items-center px-3">
-         <Navbar.Brand as={NavLink} to="/">My React Shop</Navbar.Brand>
+         <Navbar.Brand as={NavLink} to="/">Body Soap</Navbar.Brand>
          <Navbar.Toggle aria-controls="main-nav" className="my-auto ms-auto"/>
          <Navbar.Collapse id="main-nav">
              <Nav className="ms-3 me-auto">

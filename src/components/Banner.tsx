@@ -1,5 +1,5 @@
-import { Carousel, CarouselCaption } from "react-bootstrap"
-
+import { Carousel } from "react-bootstrap"
+import './banner.css'
 export default function Banner() {
   return(
       <div className="banner-full">
@@ -11,8 +11,8 @@ export default function Banner() {
               alt="First slide"
               />
               <Carousel.Caption>
-                <h3>Hot Deals</h3>
-                <p>Save big on popular gadgets</p>
+                <h3>Body Soap</h3>
+                <p>Save big on popular soap</p>
               </Carousel.Caption>
           </Carousel.Item>
           <Carousel.Item>
@@ -22,8 +22,8 @@ export default function Banner() {
               alt="Second slide"
               />
               <Carousel.Caption>
-                <h3>Hot Deals</h3>
-                <p>Save big on popular gadgets</p>
+                <h3>Body Soap</h3>
+                <p>Save big on popular soap</p>
               </Carousel.Caption>
           </Carousel.Item>
           <Carousel.Item>
@@ -33,8 +33,8 @@ export default function Banner() {
               alt="Third slide"
               />
               <Carousel.Caption>
-                <h3>Hot Deals</h3>
-                <p>Save big on popular gadgets</p>
+                <h3>Body Soap</h3>
+                <p>Save big on popular soap</p>
               </Carousel.Caption>
           </Carousel.Item>
         </Carousel>
